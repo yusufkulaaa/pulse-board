@@ -377,3 +377,9 @@ results/          raw benchmark output
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Portfolio edition
+
+For this portfolio edition, OpenAI Codex assisted Yusuf Kula with provenance documentation and the removal of private contact details and any machine-local paths found in the copied history. Some commit IDs differ from the upstream history.
+
+[Source repository](https://github.com/chipontix/pulse-board)
